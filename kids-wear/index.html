@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHILDRENSMART | Smart Fashion for Smart Kids</title>
+    <!-- Font Awesome 6 (free icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <link rel="stylesheet" href="./index.css">
+
+</head>
+<body>
+
+<!-- ========== NAVBAR (MENU SECTION) ========== -->
+<nav class="navbar">
+    <div class="logo-area">
+        <div class="logo-icon"><i class="fas fa-child"></i><i class="fas fa-tshirt" style="font-size: 0.8rem;"></i></div>
+        <div>
+            <div class="logo-text"><i>CHILDREN<span>SMART</span></i></div>
+            <div class="logo-sub">smart fashion · happy kids</div>
+        </div>
+    </div>
+    <div class="menu-toggle" id="mobileMenuToggle"><i class="fas fa-bars"></i></div>
+    <ul class="nav-menu" id="navMenu">
+        <!-- Products dropdown -->
+        <li class="nav-item">
+            <a href="#" class="nav-link">Products <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+                <li><a href="#shoes-row">👟 Children’s Shoes</a></li>
+                <li><a href="#uniforms-row">🎒 School Uniforms</a></li>
+                <li><a href="#skirts-row">👗 Girls’ Skirts</a></li>
+                <li><a href="#trousers-row">👖 Boys’ Trousers</a></li>
+                <li><a href="#blouses-row">👚 Girls’ Blouses</a></li>
+                <li><a href="#toys-girls-row">🧸 Girls’ Toys</a></li>
+                <li><a href="#toys-boys-row">🚗 Boys’ Toys</a></li>
+            </ul>
+        </li>
+        <!-- Services -->
+        <li class="nav-item">
+            <a href="#" class="nav-link">Services <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+                <li><a href="#">🏠 Home Delivery</a></li>
+                <li><a href="#">📱 Online Ordering</a></li>
+                <li><a href="#">📦 Bulk Purchases</a></li>
+                <li><a href="#">🎁 Gift Packaging</a></li>
+                <li><a href="#">💎 Membership Discounts</a></li>
+            </ul>
+        </li>
+        <!-- Customer Service -->
+        <li class="nav-item">
+            <a href="#" class="nav-link">Customer Service <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+                <li><a href="#">❓ FAQ</a></li>
+                <li><a href="#">🔄 Returns Policy</a></li>
+                <li><a href="#">💰 Refund Policy</a></li>
+                <li><a href="#">📍 Track Order</a></li>
+                <li><a href="#">📞 Customer Support</a></li>
+            </ul>
+        </li>
+        <!-- Contact Us -->
+        <li class="nav-item">
+            <a href="#" class="nav-link">Contact Us <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+                <li><a href="#">✉️ Email Us</a></li>
+                <li><a href="#">📞 Phone Numbers</a></li>
+                <li><a href="#">📱 Social Media Links</a></li>
+                <li><a href="#">🏬 Store Locations</a></li>
+            </ul>
+        </li>
+    </ul>
+    <div class="search-wrapper">
+        <i class="fas fa-search"></i>
+        <input type="text" placeholder="Search for children’s products">
+    </div>
+</nav>
+
+<main>
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero">
+        <div class="hero-grid">
+            <div class="hero-left">
+                <h1><i>Smart Fashion for Smart Kids</i></h1>
+                <p>CHILDRENSMART is your trusted destination for premium, joyful, and affordable children’s clothing & accessories. Designed for happy adventures and lasting comfort.</p>
+                <div class="btn-group">
+                    <a href="#" class="btn-primary">🛍️ Shop Now</a>
+                    <a href="#" class="btn-secondary">✨ View Collections</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <img src="https://i1-e.pinimg.com/1200x/04/d2/c6/04d2c61806de79bbb9eb973ba52e7314.jpg" alt="Happy Children with fashion">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== MAIN LAYOUT (SIDEBAR + PRODUCTS) ========== -->
+    <div class="main-layout">
+        <!-- SIDEBAR NAVIGATION -->
+        <aside class="sidebar">
+            <h3><i class="fas fa-list-ul"></i> Shop by Category</h3>
+            <ul>
+                <li><a href="#shoes-row">👟 Children’s Shoes</a></li>
+                <li><a href="#toys-girls-row">🎀 Girls’ Toys</a></li>
+                <li><a href="#toys-boys-row">🚀 Boys’ Toys</a></li>
+                <li><a href="#uniforms-row">📚 Sample School Uniforms</a></li>
+                <li><a href="#blouses-row">🌸 Girls’ Blouses</a></li>
+                <li><a href="#trousers-row">👖 Boys’ Trousers</a></li>
+                <li><a href="#skirts-row">👗 Girls’ Skirts</a></li>
+            </ul>
+        </aside>
+
+        <!-- PRODUCT SECTION (7 ROWS with product cards) -->
+        <section class="products-area">
+            <!-- 1. Children's Shoes Row -->
+            <div class="product-row" id="childrens-shoes">
+                <h2 class="row-title"><i class="fas fa-shoe-prints"></i> Children's Shoes</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop" alt="Male Sandals" class="product-img">
+                        </div>
+                        <h3 class="product-name">Male Sandals</h3>
+                        <p class="product-price">$24.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=300&h=300&fit=crop" alt="Female Sandals" class="product-img">
+                        </div>
+                        <h3 class="product-name">Female Sandals</h3>
+                        <p class="product-price">$22.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=300&h=300&fit=crop" alt="Laced Shoes" class="product-img">
+                        </div>
+                        <h3 class="product-name">Laced Shoes</h3>
+                        <p class="product-price">$34.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=300&h=300&fit=crop" alt="Non-Laced Shoes" class="product-img">
+                        </div>
+                        <h3 class="product-name">Non-Laced Shoes</h3>
+                        <p class="product-price">$29.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=300&h=300&fit=crop" alt="Canvas Shoes" class="product-img">
+                        </div>
+                        <h3 class="product-name">Canvas Shoes</h3>
+                        <p class="product-price">$19.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- 2. Girls’ Toys Row -->
+            <div id="toys-girls-row" class="product-row">
+                <h2 class="row-title"><i class="fas fa-doll"></i> Girls' Toys</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1558060370-d644479cb6f7?w=300&h=300&fit=crop" alt="Barbie Dolls" class="product-img">
+                        </div>
+                        <h3 class="product-name">Barbie Dolls</h3>
+                        <p class="product-price">$14.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1559715544-33be62554bc3?w=300&h=300&fit=crop" alt="Teddy Bears" class="product-img">
+                        </div>
+                        <h3 class="product-name">Teddy Bears</h3>
+                        <p class="product-price">$12.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=300&h=300&fit=crop" alt="Princess Toy Sets" class="product-img">
+                        </div>
+                        <h3 class="product-name">Princess Toy Sets</h3>
+                        <p class="product-price">$29.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://www.pinterest.com/pin/46865652369091641" alt="Kitchen Toy Sets" class="product-img">
+                        </div>
+                        <h3 class="product-name">Kitchen Toy Sets</h3>
+                        <p class="product-price">$39.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=300&h=300&fit=crop" alt="Fashion Dolls" class="product-img">
+                        </div>
+                        <h3 class="product-name">Fashion Dolls</h3>
+                        <p class="product-price">$18.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            
+
+            <!-- Row 3: Boys' Toys -->
+            <div class="product-row" id="boys-toys">
+                <h2 class="row-title"><i class="fas fa-car"></i> Boys' Toys</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1581235720704-06d3acfcb36f?w=300&h=300&fit=crop" alt="Toy Cars" class="product-img">
+                        </div>
+                        <h3 class="product-name">Toy Cars</h3>
+                        <p class="product-price">$9.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=300&h=300&fit=crop" alt="Robots" class="product-img">
+                        </div>
+                        <h3 class="product-name">Robots</h3>
+                        <p class="product-price">$24.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=300&h=300&fit=crop" alt="Football Toys" class="product-img">
+                        </div>
+                        <h3 class="product-name">Football Toys</h3>
+                        <p class="product-price">$15.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1585366119957-e9730b6d0f60?w=300&h=300&fit=crop" alt="Building Blocks" class="product-img">
+                        </div>
+                        <h3 class="product-name">Building Blocks</h3>
+                        <p class="product-price">$19.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1594787318286-3d835c1d207f?w=300&h=300&fit=crop" alt="Racing Cars" class="product-img">
+                        </div>
+                        <h3 class="product-name">Racing Cars</h3>
+                        <p class="product-price">$27.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- 4. School Uniforms Row -->
+            <div id="uniforms-row" class="product-row">
+                <h2 class="row-title"><i class="fas fa-user-graduate"></i> School Uniforms</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?w=300&h=300&fit=crop" alt="Nursery Uniforms" class="product-img">
+                        </div>
+                        <h3 class="product-name">Nursery Uniforms</h3>
+                        <p class="product-price">$19.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=300&h=300&fit=crop" alt="Primary School Uniforms" class="product-img">
+                        </div>
+                        <h3 class="product-name">Primary School Uniforms</h3>
+                        <p class="product-price">$24.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1519457431-44ccd64a579b?w=300&h=300&fit=crop" alt="Secondary School Uniforms" class="product-img">
+                        </div>
+                        <h3 class="product-name">Secondary School Uniforms</h3>
+                        <p class="product-price">$29.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=300&h=300&fit=crop" alt="Sports Wear" class="product-img">
+                        </div>
+                        <h3 class="product-name">Sports Wear</h3>
+                        <p class="product-price">$22.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=300&h=300&fit=crop" alt="Cardigans" class="product-img">
+                        </div>
+                        <h3 class="product-name">Cardigans</h3>
+                        <p class="product-price">$18.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- 5. Girls’ Blouses Row (populated with different fashionable styles) -->
+            <div id="blouses-row" class="product-row">
+                <h2 class="row-title">👚 Girls’ Blouses</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=300&h=300&fit=crop" alt="Floral Blouse" class="product-img">
+                        </div>
+                        <h3 class="product-name">Floral Blouse</h3>
+                        <p class="product-price">$16.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1554568218-0f1715e72254?w=300&h=300&fit=crop" alt="Polka Dot Blouse" class="product-img">
+                        </div>
+                        <h3 class="product-name">Polka Dot Blouse</h3>
+                        <p class="product-price">$14.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=300&h=300&fit=crop" alt="Striped Blouse" class="product-img">
+                        </div>
+                        <h3 class="product-name">Striped Blouse</h3>
+                        <p class="product-price">$15.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=300&h=300&fit=crop" alt="Ruffled Blouse" class="product-img">
+                        </div>
+                        <h3 class="product-name">Ruffled Blouse</h3>
+                        <p class="product-price">$18.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=300&h=300&fit=crop" alt="Pastel Blouse" class="product-img">
+                        </div>
+                        <h3 class="product-name">Pastel Blouse</h3>
+                        <p class="product-price">$17.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- 6. Boys’ Trousers Row (chinos, jeans, joggers, school, casual) -->
+            <div id="trousers-row" class="product-row">
+                <h2 class="row-title">👖 Boys’ Trousers</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=300&h=300&fit=crop" alt="Chinos" class="product-img">
+                        </div>
+                        <h3 class="product-name">Chinos</h3>
+                        <p class="product-price">$21.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=300&h=300&fit=crop" alt="Jeans Trousers" class="product-img">
+                        </div>
+                        <h3 class="product-name">Jeans Trousers</h3>
+                        <p class="product-price">$24.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?w=300&h=300&fit=crop" alt="Joggers" class="product-img">
+                        </div>
+                        <h3 class="product-name">Joggers</h3>
+                        <p class="product-price">$19.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=300&h=300&fit=crop" alt="School Trousers" class="product-img">
+                        </div>
+                        <h3 class="product-name">School Trousers</h3>
+                        <p class="product-price">$17.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1552902865-b72c031ac5ea?w=300&h=300&fit=crop" alt="Casual Trousers" class="product-img">
+                        </div>
+                        <h3 class="product-name">Casual Trousers</h3>
+                        <p class="product-price">$20.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- 7. Girls’ Skirts Row (pleated, short, school, denim, fashion) -->
+            <div id="skirts-row" class="product-row">
+                <h2 class="row-title">👗 Girls’ Skirts</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://www.pinterest.com/pin/896075657147701664/" alt="Pleated Skirt" class="product-img">
+                        </div>
+                        <h3 class="product-name">Pleated Skirt</h3>
+                        <p class="product-price">$16.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=300&h=300&fit=crop" alt="Short Skirt" class="product-img">
+                        </div>
+                        <h3 class="product-name">Short Skirt</h3>
+                        <p class="product-price">$14.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=300&h=300&fit=crop" alt="School Skirt" class="product-img">
+                        </div>
+                        <h3 class="product-name">School Skirt</h3>
+                        <p class="product-price">$15.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=300&h=300&fit=crop" alt="Denim Skirt" class="product-img">
+                        </div>
+                        <h3 class="product-name">Denim Skirt</h3>
+                        <p class="product-price">$18.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=300&h=300&fit=crop" alt="Fashion Skirt" class="product-img">
+                        </div>
+                        <h3 class="product-name">Fashion Skirt</h3>
+                        <p class="product-price">$19.99</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+    </div>
+</main>
+<!-- ========== FOOTER SECTION ========== -->
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h4>About Us</h4>
+            <p>CHILDRENSMART brings joy & quality fashion to little ones. Trusted by parents worldwide since 2020.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#">New Arrivals</a></li>
+                <li><a href="#">Best Sellers</a></li>
+                <li><a href="#">Offers & Coupons</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Customer Support</h4>
+            <ul>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Shipping Info</a></li>
+                <li><a href="#">Easy Returns</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Contact Information</h4>
+            <p>📧 hello@childrensmart.com</p>
+            <p>📞 +1 (888) 123-KIDS</p>
+            <p>📍 123 Fashion Ave, NY</p>
+        </div>
+        <div class="footer-col">
+            <h4>Social Media</h4>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">© 2026 CHILDRENSMART. All Rights Reserved.</div>
+</footer>
+
+<!-- Simple JavaScript for smooth scrolling, dropdown helper for mobile (enhances UX) -->
+<script>
+    // Smooth scroll for sidebar links and any anchor from dropdowns
+    document.querySelectorAll('.sidebar a, .dropdown-menu a').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const href = this.getAttribute('href');
+            if (href && href.startsWith('#')) {
+                e.preventDefault();
+                const targetElement = document.querySelector(href);
+                if (targetElement) {
+                    targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }
+        });
+    });
+    // Optional mobile menu toggle (basic responsiveness for very small screens)
+    const toggleBtn = document.getElementById('mobileMenuToggle');
+    const navMenu = document.getElementById('navMenu');
+    if (toggleBtn) {
+        toggleBtn.addEventListener('click', () => {
+            if (navMenu.style.display === 'flex') {
+                navMenu.style.display = 'none';
+            } else {
+                navMenu.style.display = 'flex';
+                navMenu.style.flexDirection = 'column';
+                navMenu.style.width = '100%';
+                navMenu.style.marginTop = '12px';
+            }
+        });
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768) {
+                navMenu.style.display = 'flex';
+                navMenu.style.flexDirection = 'row';
+            } else if (navMenu.style.display !== 'flex') {
+                navMenu.style.display = 'none';
+            }
+        });
+    }
+</script>
+</body>
+</html>
